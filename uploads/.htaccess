@@ -1,0 +1,7 @@
+<FilesMatch "\.(php|php[0-9]|phtml|phar)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_autoindex.c>
+  Options -Indexes
+</IfModule>
